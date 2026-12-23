@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="he">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>A GAMES</title>
+<style>
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f4f5f7;
+  color: #222;
+}
+header {
+  background: white;
+  padding: 25px 8%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #ddd;
+}
+h1 { margin: 0; font-size: 30px; }
+main { padding: 35px 8%; }
+.games {
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(220px,1fr));
+  gap: 20px;
+}
+.game {
+  background: white;
+  border-radius: 12px;
+  padding: 15px;
+  box-shadow: 0 2px 8px #0001;
+}
+.game img {
+  width: 100%;
+  border-radius: 8px;
+}
+button {
+  background: #222;
+  color: white;
+  border: 0;
+  padding: 12px 20px;
+  border-radius: 7px;
+  cursor: pointer;
+}
+</style>
+</head>
+<body>
+<header>
+  <h1>A GAMES 🎮</h1>
+  <span>My Games</span>
+</header>
+<main>
+  <h2>Welcome to A GAMES!</h2>
+  <p>Play games created by me.</p>
+  <div class="games">
+    <div class="game">
+      <img src="https://placehold.co/500x280/222/fff?text=SPACE+BATTLE">
+      <h3>Space Battle</h3>
+      <p>My first game</p>
+      <button onclick="alert('Game coming soon!')">PLAY</button>
+    </div>
+  </div>
+</main>
+</body>
+</html>
